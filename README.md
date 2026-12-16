@@ -1,3 +1,3 @@
 # Nomad Budget — staging
 
-Сборка из f81ce0ee27a031de8ba2bc3a1b95f3b0a0702695, только тестовые данные.
+Сборка из ad1b731cd570b9f893b6daa11d18cc40fcbfda65, только тестовые данные.
